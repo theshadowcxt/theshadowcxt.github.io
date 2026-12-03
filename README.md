@@ -2,11 +2,7 @@
       <p class="intro">Términos de servicio y política de privacidad para el uso del bot comunitario de Super Power Training Simulator.</p>
       <nav aria-label="Secciones">
         <a href="#terminos">Términos de servicio</a>
-        <a href="#privacidad">Política de privacidad</a>
       </nav>
-      <div class="notice">
-        <strong>Antes de publicar:</strong> completá los datos de contacto y verificá que las prácticas descritas aquí coincidan con el código y los servicios que realmente utiliza el bot. Este documento es un modelo informativo, no asesoramiento legal.
-      </div>
     </header>
     <section id="terminos">
       <div class="eyebrow">01 · Condiciones de uso</div>
@@ -38,7 +34,5 @@
       <h3>8. Modificaciones de los términos</h3>
       <p>Estos términos pueden actualizarse cuando cambien las funciones o el funcionamiento del servicio. Las modificaciones relevantes se comunicarán en el servidor o mediante los canales disponibles.</p>
       <h3>9. Contacto</h3>
-      <p>Para consultas sobre estos términos, contactá con el responsable del Bot mediante el siguiente canal: <strong>[AGREGAR CONTACTO O SERVIDOR DE SOPORTE]</strong>.</p>
+      <p>Para consultas sobre estos términos, contactá con el responsable del Bot mediante el siguiente canal: <strong>Discord: justacxt</strong>.</p>
     </section>
-    <section id="privacidad">
-      <div class="eyebrow">02 · Datos personales</div>
